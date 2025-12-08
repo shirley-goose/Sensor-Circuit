@@ -1,5 +1,5 @@
 # 🕹️ POP: Quick Command Game Project
-
+![image](https://github.com/shirley-goose/Sensor-Circuit/blob/main/src/IMG_3100.jpeg)
 ## Project Overview
 This project implements a fast-paced reaction game built around the **Seed Studio XIAO ESP32** microcontroller. The objective is for the player to perform the correct physical action in response to randomly generated commands within a strict time limit. The game uses a state machine structure, integrating `SSD1306 128x64 OLED screen`, `ADXL345 Accelerometer`, `Rotary Encoder`, `LiPo Battery`, `NeoPixel LEDs`, and `On/Off Switch` to create a tense and interactive experience.
 
