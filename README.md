@@ -6,12 +6,13 @@ This project implements a fast-paced reaction game built around the **Seed Studi
 ## Gameplay and Rules
 ### Core Commands
 The game features four distinct action commands the player must execute within the allotted time:
+| Command | Action Description | Corresponding Hardware | 
 | ---- ｜ ---- ｜ ---- ｜
-| Command | Action Description | Corresponding Hardware
-| PUSH IT! | Press the rotary encoder button once. | Encoder Button
-| PUSH TWICE! | Quickly double-press the rotary encoder button within 1.0 second. | Encoder Button
-| ROTATE IT! | Quickly rotate the rotary encoder (in any direction). | Encoder A/B Phases
-| SHAKE IT! | Vigorously shake the device. | ADXL345 Accelerometer
+
+| PUSH IT! | Press the rotary encoder button once. | Encoder Button |
+| PUSH TWICE! | Quickly double-press the rotary encoder button within 1.0 second. | Encoder Button |
+| ROTATE IT! | Quickly rotate the rotary encoder (in any direction). | Encoder A/B Phases |
+| SHAKE IT! | Vigorously shake the device. | ADXL345 Accelerometer |
 
 ### Difficulty and Time Rules
 - **Difficulty Selection**: At the start of the game, the player selects the difficulty using the rotary encoder: **EASY, MEDIUM, or HARD**.
@@ -43,10 +44,11 @@ The project leverages the power of the `XIAO ESP32`, connecting all peripherals 
 - Switch
 
 ### Pin Mapping
+| Component | Function | ESP32C3 Pin | Notes | 
 | ---- | ---- | ---- | ---- |
-| Component | Function | ESP32C3 Pin | Notes
-| OLED/ADXL345 | SDA (Data) | D4 | Shared I2C Bus
-| OLED/ADXL345 | SCL (Clock) | D5 | Shared I2C Bus
+
+| OLED/ADXL345 | SDA (Data) | D4 | Shared I2C Bus |
+| OLED/ADXL345 | SCL (Clock) | D5 | Shared I2C Bus |
 | NeoPixel LED | DATA | D3 | |
 | Rotary Encoder | A Phase (CLK) | D10 | |
 | Rotary Encoder | B Phase (DT) | D9 | |
