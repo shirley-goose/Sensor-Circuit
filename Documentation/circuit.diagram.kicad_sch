@@ -1375,6 +1375,142 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_SPST"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPST"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Single Pole Single Throw (SPST) switch"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "switch lever"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_SPST_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 0.254) (xy 1.524 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPST_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -1503,13 +1639,13 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 95.25) (xy 191.77 105.41)
+			(xy 208.28 113.03) (xy 212.09 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "07f8ff1b-4a3d-4029-85cd-8afa3b02078b")
+		(uuid "0424ad82-5647-4cb8-b04c-2ead88310699")
 	)
 	(wire
 		(pts
@@ -1520,16 +1656,6 @@
 			(type default)
 		)
 		(uuid "096ed21d-9fd1-4e4a-8d54-1b50c5db4329")
-	)
-	(wire
-		(pts
-			(xy 198.12 68.58) (xy 198.12 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ac9435f-5fe1-4678-9608-c773f6415f56")
 	)
 	(wire
 		(pts
@@ -1550,16 +1676,6 @@
 			(type default)
 		)
 		(uuid "1988ba41-9c01-4e66-8adb-7d373f5cafb0")
-	)
-	(wire
-		(pts
-			(xy 191.77 110.49) (xy 182.88 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20f40022-887b-4505-90db-643e631620ee")
 	)
 	(wire
 		(pts
@@ -1613,23 +1729,33 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 110.49) (xy 182.88 68.58)
+			(xy 218.44 118.11) (xy 208.28 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3d93811a-e40b-482d-8292-0e11b5d2571a")
+		(uuid "4185ca58-2e5d-463a-a52f-de0ba2405e0b")
 	)
 	(wire
 		(pts
-			(xy 220.98 107.95) (xy 213.36 107.95)
+			(xy 198.12 97.79) (xy 212.09 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4902a1d3-78c3-40d7-9763-7b5b374db472")
+		(uuid "43410f23-01c0-4f13-b0ce-c28fa0e7900e")
+	)
+	(wire
+		(pts
+			(xy 208.28 115.57) (xy 215.9 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c465214-914b-49b8-b540-30dbe173a932")
 	)
 	(wire
 		(pts
@@ -1643,16 +1769,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 107.95) (xy 187.96 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e6325b5-95e3-4a2e-83aa-1760b4c3a9ea")
-	)
-	(wire
-		(pts
 			(xy 213.36 107.95) (xy 213.36 110.49)
 		)
 		(stroke
@@ -1660,6 +1776,16 @@
 			(type default)
 		)
 		(uuid "6a3f967b-d050-4e92-be8b-482b7e6ac4aa")
+	)
+	(wire
+		(pts
+			(xy 213.36 107.95) (xy 220.98 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e0b9b55-b9cb-4b5e-b9fd-9c41df62b659")
 	)
 	(wire
 		(pts
@@ -1673,27 +1799,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 95.25) (xy 198.12 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7bb60558-e9b8-428e-aaad-69100a4e4255")
-	)
-	(wire
-		(pts
-			(xy 182.88 68.58) (xy 198.12 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84b54d80-a69e-4717-b11f-15bf6743183f")
-	)
-	(wire
-		(pts
-			(xy 228.6 107.95) (xy 228.6 144.78)
+			(xy 238.76 107.95) (xy 238.76 144.78)
 		)
 		(stroke
 			(width 0)
@@ -1723,6 +1829,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 92.71) (xy 215.9 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad99eeaf-b991-4901-862c-f9af61206f6c")
+	)
+	(wire
+		(pts
 			(xy 213.36 110.49) (xy 208.28 110.49)
 		)
 		(stroke
@@ -1733,17 +1849,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 92.71) (xy 203.2 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2369f79-eb67-439f-8bf2-18f6d11a8ee2")
-	)
-	(wire
-		(pts
-			(xy 198.12 95.25) (xy 198.12 88.9)
+			(xy 198.12 97.79) (xy 198.12 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1753,7 +1859,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 144.78) (xy 207.01 144.78)
+			(xy 238.76 144.78) (xy 207.01 144.78)
 		)
 		(stroke
 			(width 0)
@@ -1773,6 +1879,26 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 63.5) (xy 218.44 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c457595f-e718-407e-b451-e834f13be4a3")
+	)
+	(wire
+		(pts
+			(xy 212.09 97.79) (xy 212.09 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5fdfe66-d049-445b-9c86-af5af4ab043b")
+	)
+	(wire
+		(pts
 			(xy 191.77 115.57) (xy 182.88 115.57)
 		)
 		(stroke
@@ -1783,13 +1909,33 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 107.95) (xy 187.96 92.71)
+			(xy 198.12 73.66) (xy 198.12 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e2f21d28-c1d4-4bd6-91c5-f66f64eb32f8")
+		(uuid "d562efa4-b53b-49fa-a928-ea851c29bca0")
+	)
+	(wire
+		(pts
+			(xy 218.44 63.5) (xy 218.44 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e52f875a-690d-4fc4-8ad4-b62b22578ef8")
+	)
+	(wire
+		(pts
+			(xy 203.2 92.71) (xy 215.9 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5d03b75-b98e-49ce-9c73-270ce86092ec")
 	)
 	(wire
 		(pts
@@ -2062,7 +2208,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "64852271-95e1-441c-8a91-276d35769519")
 		(property "Reference" "#PWR03"
 			(at 167.64 143.51 0)
@@ -2074,7 +2219,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 167.64 144.78 0)
+			(at 164.084 147.828 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2198,7 +2343,7 @@
 	)
 	(symbol
 		(lib_id "Device:Battery_Cell")
-		(at 223.52 107.95 270)
+		(at 233.68 107.95 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2207,7 +2352,7 @@
 		(fields_autoplaced yes)
 		(uuid "7d3bbfc5-e61d-4e4f-8419-ece562f4e1e7")
 		(property "Reference" "BT1"
-			(at 225.3615 100.33 90)
+			(at 235.5215 100.33 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2215,7 +2360,7 @@
 			)
 		)
 		(property "Value" "3.3V"
-			(at 225.3615 102.87 90)
+			(at 235.5215 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2223,7 +2368,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 225.044 107.95 90)
+			(at 235.204 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2232,7 +2377,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 225.044 107.95 90)
+			(at 235.204 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2241,7 +2386,7 @@
 			)
 		)
 		(property "Description" "Single-cell battery"
-			(at 223.52 107.95 0)
+			(at 233.68 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2266,13 +2411,146 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 203.2 149.86 180)
+		(at 200.66 88.9 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
+		(uuid "8d001ff7-ab76-49fe-8e4f-90013e98c3d0")
+		(property "Reference" "#PWR05"
+			(at 200.66 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.66 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 200.66 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bacfa4a9-e6cc-4bb6-8a8f-486ccda0bb81")
+		)
+		(instances
+			(project ""
+				(path "/2f8542dc-e963-42d8-8e1f-35cbfa395a31"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPST")
+		(at 226.06 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d23c724-a757-4ee7-8599-684b7b802841")
+		(property "Reference" "SW3"
+			(at 226.06 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPST"
+			(at 226.06 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 226.06 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8758b9df-cbfa-4cec-a55e-793c06c07105")
+		)
+		(pin "1"
+			(uuid "484439c1-f48f-4d13-a8c0-5901d268ab9f")
+		)
+		(instances
+			(project ""
+				(path "/2f8542dc-e963-42d8-8e1f-35cbfa395a31"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 149.86 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(uuid "a65ffee6-f158-41c0-b283-c5f2baa6d7c8")
 		(property "Reference" "#PWR01"
 			(at 203.2 143.51 0)
@@ -2284,7 +2562,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 203.2 144.78 0)
+			(at 200.152 147.066 0)
 			(effects
 				(font
 					(size 1.27 1.27)
