@@ -361,7 +361,7 @@ def state_waiting_for_command():
     clear_group(main_group)
     if len(game_labels) == 0:
         game_labels.append(label.Label(terminalio.FONT, text="", x=0, y=5))      
-        game_labels.append(label.Label(terminalio.FONT, text="", x=25, y=30, scale=2)) 
+        game_labels.append(label.Label(terminalio.FONT, text="", x=5, y=30, scale=2)) 
         game_labels.append(label.Label(terminalio.FONT, text="", x=0, y=55))     
     main_group.append(game_labels)
 
